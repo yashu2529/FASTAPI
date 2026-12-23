@@ -1,0 +1,12 @@
+
+E-Commerce-React-App/venv/
+E-Commerce-React-App/.env
+E-Commerce-React-App/node_modules/
+__pycache__/
+*.pyc
+
+**/.env
+**/__pycache__/
+*.pyc
+**/venv/
+**/node_modules/
